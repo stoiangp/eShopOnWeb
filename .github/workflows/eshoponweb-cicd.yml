@@ -9,7 +9,7 @@ on:
 #Environment variables https://docs.github.com/en/actions/learn-github-actions/environment-variables
 env:
   RESOURCE-GROUP: rg-eshoponweb-stoiangp
-  LOCATION: germanywestcentral
+  LOCATION: eastus
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: c78582d7-3d27-48ea-8800-cf2f5be5e605
   WEBAPP-NAME: eshoponweb-webapp-stoiangp
